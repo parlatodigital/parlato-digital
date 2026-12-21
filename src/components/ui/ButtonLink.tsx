@@ -11,7 +11,7 @@ const variants: Record<Variant, string> = {
   primary: "bg-brand text-ink hover:bg-brand-hover",
   outline: "border border-ink text-ink hover:bg-ink hover:text-paper",
   "outline-light":
-    "border border-paper/50 text-paper hover:bg-paper hover:text-ink",
+    "border border-white/50 text-white hover:bg-white hover:text-ink",
 };
 
 type ButtonLinkProps = ComponentPropsWithoutRef<typeof Link> & {
