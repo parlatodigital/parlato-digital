@@ -1,8 +1,7 @@
 import type { Metadata } from "next";
-import { ButtonLink } from "@/components/ui/ButtonLink";
+import Link from "next/link";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { Section } from "@/components/ui/Section";
-import { siteConfig } from "@/config/site";
 
 export const metadata: Metadata = {
   title: "Planos mensais",
@@ -19,9 +18,7 @@ const plans = [
       "Hospedagem do site",
       "Site disponível na internet",
     ],
-    message:
-      "Olá! Tenho interesse no plano mensal de Hospedagem da Parlato Digital, de R$ 19,90 por mês.",
-  },
+      },
   {
     name: "Hospedagem + Manutenção",
     price: "39,90",
@@ -33,9 +30,7 @@ const plans = [
       "Pequenos ajustes no site",
     ],
     featured: true,
-    message:
-      "Olá! Tenho interesse no plano mensal de Hospedagem + Manutenção da Parlato Digital, de R$ 39,90 por mês.",
-  },
+      },
   {
     name: "Hospedagem + Manutenção + Suporte",
     price: "59,90",
@@ -46,14 +41,10 @@ const plans = [
       "Orientações de uso",
       "Esclarecimento de dúvidas",
     ],
-    message:
-      "Olá! Tenho interesse no plano mensal de Hospedagem + Manutenção + Suporte da Parlato Digital, de R$ 59,90 por mês.",
-  },
+      },
 ];
 
 export default function PlanosPage() {
-  const whatsapp = siteConfig.contact.whatsapp;
-
   return (
     <>
       <PageHeader
@@ -126,12 +117,7 @@ export default function PlanosPage() {
                       R$ {plan.price}
                     </p>
                   </div>
-                  <ButtonLink
-                    href={`https://wa.me/${whatsapp}?text=${encodeURIComponent(plan.message)}`}
-                    className="shrink-0"
-                  >
-                    Assinar plano
-                  </ButtonLink>
+                  <Link href={`/monte-seu-site?plano=${plan.id}`} className="inline-flex min-h-12 shrink-0 items-center justify-center bg-brand px-5 py-3 text-center font-semibold text-ink transition-opacity hover:opacity-90">Escolher este plano</Link>
                 </div>
               </article>
             ))}
@@ -154,11 +140,7 @@ export default function PlanosPage() {
               inicial do site é orçado conforme o projeto.
             </p>
           </div>
-          <ButtonLink
-            href={`https://wa.me/${whatsapp}?text=${encodeURIComponent("Olá! Gostaria de conhecer os planos mensais da Parlato Digital.")}`}
-          >
-            Tirar dúvidas
-          </ButtonLink>
+          <Link href="/monte-seu-site" className="inline-flex min-h-12 items-center justify-center bg-brand px-6 py-3 text-center font-semibold text-ink transition-opacity hover:opacity-90">Montar meu site</Link>
         </div>
       </Section>
     </>
