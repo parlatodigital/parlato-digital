@@ -11,6 +11,7 @@ export const metadata: Metadata = {
 
 const plans = [
   {
+    id: "hospedagem",
     name: "Hospedagem",
     price: "19,90",
     description: "Para manter seu site publicado na internet.",
@@ -20,6 +21,7 @@ const plans = [
     ],
       },
   {
+    id: "manutencao",
     name: "Hospedagem + Manutenção",
     price: "39,90",
     description: "Para manter o site hospedado e receber cuidados básicos.",
@@ -32,6 +34,7 @@ const plans = [
     featured: true,
       },
   {
+    id: "suporte",
     name: "Hospedagem + Manutenção + Suporte",
     price: "59,90",
     description: "Para quem também quer contar com ajuda e orientação.",
