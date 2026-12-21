@@ -9,12 +9,12 @@
 */
 @theme {
   --color-ink: #000000;
-  --color-paper: #ffffff;
+  --color-paper: #0b0b0b;
   --color-brand: #f26a1b;
   --color-brand-hover: #ff8236;
-  --color-surface: #f5f5f5;
-  --color-line: #e3e3e3;
-  --color-muted: #595959;
+  --color-surface: #151515;
+  --color-line: #303030;
+  --color-muted: #b3b3b3;
   --color-muted-dark: #a6a6a6;
   --color-line-dark: #2b2b2b;
 
@@ -23,7 +23,7 @@
 }
 
 html {
-  color-scheme: light;
+  color-scheme: dark;
   -webkit-text-size-adjust: 100%;
 }
 
