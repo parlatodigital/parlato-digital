@@ -68,11 +68,6 @@ export const siteConfig: SiteConfig = {
       description: "Opções de contratação e valores.",
     },
     {
-      label: "Portfólio",
-      href: "/portfolio",
-      description: "Projetos desenvolvidos pela Parlato Digital.",
-    },
-    {
       label: "Contato",
       href: "/contato",
       description: "Fale com a Parlato Digital.",
