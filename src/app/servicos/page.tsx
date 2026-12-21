@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { Section } from "@/components/ui/Section";
+import { siteConfig } from "@/config/site";
 
 export const metadata: Metadata = {
   title: "Serviços",
@@ -13,6 +14,8 @@ const services = [
   {
     name: "Site simples",
     price: "R$ 149",
+    message:
+      "Olá! Tenho interesse no Site Simples da Parlato Digital, no valor de R$ 149. Gostaria de solicitar um orçamento.",
     description:
       "Uma presença profissional na internet para apresentar seu negócio e facilitar o contato com seus clientes.",
     features: [
@@ -25,6 +28,8 @@ const services = [
   {
     name: "Site de vendas e agendamentos",
     price: "R$ 199",
+    message:
+      "Olá! Tenho interesse no Site de Vendas e Agendamentos da Parlato Digital, no valor de R$ 199. Gostaria de solicitar um orçamento.",
     description:
       "Uma página pensada para facilitar o recebimento de pedidos e solicitações de agendamento.",
     features: [
@@ -38,6 +43,8 @@ const services = [
   {
     name: "Site empresarial",
     price: "R$ 249",
+    message:
+      "Olá! Tenho interesse no Site Empresarial da Parlato Digital, no valor de R$ 249. Gostaria de solicitar um orçamento.",
     description:
       "Uma apresentação mais completa e organizada para empresas que desejam fortalecer sua presença digital.",
     features: [
@@ -51,6 +58,8 @@ const services = [
 ];
 
 export default function ServicosPage() {
+  const whatsappNumber = siteConfig.contact.whatsapp;
+
   return (
     <>
       <PageHeader
@@ -107,8 +116,11 @@ export default function ServicosPage() {
                   </li>
                 ))}
               </ul>
-              <ButtonLink href="/contato" className="mt-8 w-full">
-                Solicitar orçamento
+              <ButtonLink
+                href={`https://wa.me/${whatsappNumber}?text=${encodeURIComponent(service.message)}`}
+                className="mt-8 w-full"
+              >
+                Solicitar orçamento pelo WhatsApp
               </ButtonLink>
             </article>
           ))}
@@ -128,7 +140,11 @@ export default function ServicosPage() {
             e encontrar a melhor solução para o seu negócio.
           </p>
           <div className="mt-8 flex justify-center">
-            <ButtonLink href="/contato">Fale com a Parlato Digital</ButtonLink>
+            <ButtonLink
+              href={`https://wa.me/${whatsappNumber}?text=${encodeURIComponent("Olá! Gostaria de conversar sobre um projeto de site para meu negócio.")}`}
+            >
+              Fale com a Parlato Digital pelo WhatsApp
+            </ButtonLink>
           </div>
         </div>
       </Section>
