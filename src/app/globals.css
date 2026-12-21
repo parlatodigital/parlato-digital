@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+/*
+  Identidade visual — Parlato Digital
+  Preto, branco e laranja. O laranja é usado apenas como destaque
+  (botões, item ativo do menu, foco). Texto pequeno em laranja sobre
+  branco não atinge contraste suficiente, por isso o laranja nunca é
+  usado como cor de texto sobre fundo claro.
+*/
+@theme {
+  --color-ink: #000000;
+  --color-paper: #ffffff;
+  --color-brand: #f26a1b;
+  --color-brand-hover: #ff8236;
+  --color-surface: #f5f5f5;
+  --color-line: #e3e3e3;
+  --color-muted: #595959;
+  --color-muted-dark: #a6a6a6;
+  --color-line-dark: #2b2b2b;
+
+  --font-sans: "Instrument Sans Variable", ui-sans-serif, system-ui,
+    -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+html {
+  color-scheme: light;
+  -webkit-text-size-adjust: 100%;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-brand);
+  outline-offset: 3px;
+}
+
+::selection {
+  background: var(--color-brand);
+  color: var(--color-ink);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
