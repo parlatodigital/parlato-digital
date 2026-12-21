@@ -36,8 +36,8 @@ export function NavLinks({ orientation, onNavigate }: NavLinksProps) {
                   ? "border-b-2 py-1 text-sm"
                   : "border-l-4 py-3.5 pl-4 text-lg",
                 active
-                  ? "border-brand text-ink"
-                  : "border-transparent text-muted hover:text-ink",
+                  ? "border-brand text-brand"
+                  : "border-transparent text-muted hover:text-brand",
               )}
             >
               {item.label}
