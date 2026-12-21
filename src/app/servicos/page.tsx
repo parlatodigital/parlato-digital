@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { ButtonLink } from "@/components/ui/ButtonLink";
+import Link from "next/link";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { Section } from "@/components/ui/Section";
 import { siteConfig } from "@/config/site";
@@ -116,12 +116,7 @@ export default function ServicosPage() {
                   </li>
                 ))}
               </ul>
-              <ButtonLink
-                href={`https://wa.me/${whatsappNumber}?text=${encodeURIComponent(service.message)}`}
-                className="mt-8 w-full"
-              >
-                Solicitar orçamento pelo WhatsApp
-              </ButtonLink>
+              <Link href="/monte-seu-site" className="mt-8 inline-flex min-h-12 w-full items-center justify-center bg-brand px-5 py-3 text-center font-semibold text-ink transition-opacity hover:opacity-90">Montar meu site</Link>
             </article>
           ))}
         </div>
@@ -139,13 +134,7 @@ export default function ServicosPage() {
             Conte um pouco sobre seu projeto. Vamos entender o que você precisa
             e encontrar a melhor solução para o seu negócio.
           </p>
-          <div className="mt-8 flex justify-center">
-            <ButtonLink
-              href={`https://wa.me/${whatsappNumber}?text=${encodeURIComponent("Olá! Gostaria de conversar sobre um projeto de site para meu negócio.")}`}
-            >
-              Fale com a Parlato Digital pelo WhatsApp
-            </ButtonLink>
-          </div>
+          <div className="mt-8 flex justify-center"><Link href="/monte-seu-site" className="inline-flex min-h-12 items-center justify-center bg-brand px-6 py-3 text-center font-semibold text-ink transition-opacity hover:opacity-90">Monte seu site</Link></div>
         </div>
       </Section>
     </>
