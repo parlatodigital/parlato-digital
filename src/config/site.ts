@@ -40,7 +40,7 @@ export const siteConfig: SiteConfig = {
   location: "Monte Sião - MG",
   contact: {
     email: "",
-    whatsapp: "",
+    whatsapp: "5535991633644",
     instagram: {
       handle: "@parlatodigital",
       url: "https://www.instagram.com/parlatodigital/",
