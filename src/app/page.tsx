@@ -9,7 +9,7 @@ export default function HomePage() {
 
   return (
     <>
-      <section className="bg-ink text-paper">
+      <section className="bg-ink text-white">
         <Container className="py-20 sm:py-28 lg:py-36">
           <h1 className="max-w-4xl text-4xl leading-[1.05] font-semibold tracking-tight text-balance sm:text-6xl lg:text-7xl">
             Sites criados e desenvolvidos para o seu negócio.
