@@ -12,7 +12,7 @@ export function Footer() {
   const channels = getContactChannels();
 
   return (
-    <footer className="bg-ink text-paper">
+    <footer className="bg-ink text-white">
       <Container className="grid gap-12 py-14 md:grid-cols-[1.4fr_1fr_1fr]">
         <div>
           <Logo />
