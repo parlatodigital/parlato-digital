@@ -18,7 +18,7 @@ export default function HomePage() {
             {siteConfig.description} Estamos em {siteConfig.location}.
           </p>
           <div className="mt-10 flex flex-col gap-3 sm:flex-row">
-            <ButtonLink href="/contato">Fale com a Parlato Digital</ButtonLink>
+            <ButtonLink href="/monte-seu-site">Monte seu site</ButtonLink>
             <ButtonLink href="/servicos" variant="outline-light">
               Ver serviços
             </ButtonLink>
