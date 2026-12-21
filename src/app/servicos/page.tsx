@@ -58,8 +58,6 @@ const services = [
 ];
 
 export default function ServicosPage() {
-  const whatsappNumber = siteConfig.contact.whatsapp;
-
   return (
     <>
       <PageHeader
