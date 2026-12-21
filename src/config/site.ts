@@ -53,6 +53,11 @@ export const siteConfig: SiteConfig = {
       description: "Apresentação da Parlato Digital.",
     },
     {
+      label: "Monte seu site",
+      href: "/monte-seu-site",
+      description: "Escolha o modelo do site e o plano mensal.",
+    },
+    {
       label: "Serviços",
       href: "/servicos",
       description: "O que a Parlato Digital oferece.",
