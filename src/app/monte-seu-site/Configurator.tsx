@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { siteConfig } from "@/config/site";
 
 const models = [
@@ -21,6 +21,13 @@ const money = (value: number) =>
 export function Configurator() {
   const [modelId, setModelId] = useState("simples");
   const [planId, setPlanId] = useState("manutencao");
+
+  useEffect(() => {
+    const requestedPlan = new URLSearchParams(window.location.search).get("plano");
+    if (requestedPlan && monthlyPlans.some((plan) => plan.id === requestedPlan)) {
+      setPlanId(requestedPlan);
+    }
+  }, []);
   const selectedModel = useMemo(() => models.find((item) => item.id === modelId)!, [modelId]);
   const selectedPlan = useMemo(() => monthlyPlans.find((item) => item.id === planId)!, [planId]);
 
